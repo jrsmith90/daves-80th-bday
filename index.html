@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>David's 80th Key West</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a warm family birthday trip, festive but easy to read for every age
+   IDEA a vintage Key West postcard sent from the pink 1926 La Concha hotel
+   PICTURE sunset scene: the pink hotel tower, palms, the Gulf, a plane arcing in from Tampa
+   COLOUR white ground, La Concha pink fields, Gulf teal band, shamrock green only for the 17th
+   TYPE Abril Fatface for names and dates + Work Sans for text
+   LAYOUT title across the top over a full-bleed scene, facts band, day list with hanging dates; phones stack */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1d23);--ink:light-dark(#1d1a20,#f4eef1);--mut:light-dark(#5b5560,#bdb4ba);--pink:light-dark(#f8bfcc,#5e2738);--pinkd:light-dark(#c2405f,#f39ab0);--sea:light-dark(#0b7377,#0e5459);--card:light-dark(#fff4f7,#122a31);--line:light-dark(#efdde3,#24424b);--grn:light-dark(#137a40,#6fd69a);--sky1:light-dark(#ffe3bd,#1b2452);--sky2:light-dark(#f7a9bc,#6a3a6d);--sun:light-dark(#fff1c4,#f5c477);--w1:light-dark(#2aa4a6,#16506a);--w2:light-dark(#0b7377,#0a2f45);--sand:light-dark(#f2dcc2,#2f2e36);--far:light-dark(#7fb9b0,#2c4a5c);--hotel:light-dark(#ee8ea6,#b25b77);--hotels:light-dark(#d66f8c,#8a4059);--trim:light-dark(#fff6f0,#f0dfe4);--frond:light-dark(#2d8a57,#1f6248);--trunk:light-dark(#8a6646,#5a4331)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Work Sans",system-ui,-apple-system,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Abril Fatface",Georgia,serif;font-weight:400;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,4.4vw,44px);margin-bottom:14px}
+h3{font-size:22px}
+p{margin:0 0 12px}
+a{color:inherit}
+.band{padding-block:clamp(32px,5vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:999px;font:600 16px/1 "Work Sans",system-ui,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;background:var(--sea);color:#fff}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--pinkd);outline-offset:2px}
+.btn.ghost{background:transparent;color:var(--ink);border-color:currentColor}
+.btn.off{opacity:.6;cursor:not-allowed}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.topbar{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
+.topbar .in{position:relative;display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:1240px;min-height:60px;margin-inline:auto}
+.brand{font-family:"Abril Fatface",Georgia,serif;font-size:22px;line-height:1;color:var(--ink);text-decoration:none;white-space:nowrap}
+.links{display:flex;align-items:center;gap:2px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border-radius:999px;font-weight:600;font-size:15px;color:var(--mut);text-decoration:none;white-space:nowrap}
+.links a:hover{color:var(--ink);background:var(--card)}
+.links a.cta{background:var(--sea);color:#fff;margin-left:6px;padding:0 18px}
+.menubtn{display:none;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--ink);background:var(--bg);color:var(--ink);font:600 16px/1 "Work Sans",system-ui,sans-serif;cursor:pointer}
+.menubtn svg{width:18px;height:18px}
+.menubtn:focus-visible{outline:3px solid var(--pinkd);outline-offset:2px}
+@media(max-width:1023px){
+.menubtn{display:inline-flex}
+.links{display:none;position:absolute;top:100%;left:calc(-1 * max(5vw,16px));right:calc(-1 * max(5vw,16px));flex-direction:column;align-items:stretch;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:4px max(5vw,16px) 18px;box-shadow:0 14px 24px rgba(0,0,0,.12)}
+.links.open{display:flex}
+.links a{min-height:52px;padding:0 2px;border-radius:0;font-size:18px;color:var(--ink);border-bottom:1px solid var(--line)}
+.links a.cta{margin:14px 0 0;justify-content:center;border-radius:999px;border:0}
+}
+</style>
+<header class="topbar"><div class="in">
+<a class="brand" href="#top">David's 80th</a>
+<button class="menubtn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none"/></svg>Menu</button>
+<nav class="links" id="menu" aria-label="Sections"><a href="#plan">The plan</a><a href="#hotel">Hotels</a><a href="#book">Book a room</a><a href="#travel">Getting there</a><a href="#todo">Things to do</a><a href="#shop">Shopping</a><a class="cta" href="#rsvp">RSVP</a></nav>
+</div></header>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"intro" "scene" "facts";background:var(--sky1)}
+.intro{grid-area:intro;padding:clamp(28px,5vw,56px) max(5vw,16px) 10px}
+.hero h1{font-size:clamp(44px,7vw,72px);max-width:11ch}
+.hero .by{display:inline-block;margin:16px 0 0;padding:6px 14px;border-radius:999px;background:var(--bg);font-weight:600;font-size:16px}
+.hero .lede{font-size:18px;max-width:34em;margin:14px 0 22px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:10px}
+.scene{grid-area:scene;position:relative;height:clamp(230px,32vw,620px)}
+.scene svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.plane{animation:drift 6s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translate(0,0)}to{transform:translate(14px,-6px)}}
+.facts{grid-area:facts;background:var(--sea);color:#fff;padding:clamp(24px,4vw,36px) max(5vw,16px)}
+.facts h2{font-size:26px;color:#fff;margin:0 0 8px}
+.glance{list-style:none;margin:0;padding:0}
+.glance li{display:grid;grid-template-columns:4.8em minmax(0,1fr) auto;gap:2px 14px;align-items:baseline;padding:10px 0;border-top:1px solid rgba(255,255,255,.22)}
+.glance li:first-child{border-top:0}
+.glance .gd{font-weight:700;white-space:nowrap}
+.glance .gp{font-size:14px;opacity:.85;white-space:nowrap}
+.gnote{margin:14px 0 0;font-size:15px}
+.gnote a{color:#fff;font-weight:600}
+@media(max-width:479px){.glance li{grid-template-columns:4.6em minmax(0,1fr)}.glance .gp{grid-column:2}}
+@media(min-width:900px){
+.hero{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);grid-template-areas:"intro facts" "scene scene"}
+.intro{align-self:center;padding:clamp(40px,5vw,64px) 0 clamp(24px,3vw,40px) max(5vw,16px,calc((100vw - 1240px) / 2))}
+.facts{align-self:center;border-radius:22px;padding:28px 30px;margin:clamp(40px,5vw,64px) max(5vw,16px,calc((100vw - 1240px) / 2)) clamp(24px,3vw,40px) clamp(24px,4vw,56px);box-shadow:0 10px 30px rgba(0,0,0,.12)}
+}
+</style>
+<header class="hero" id="top">
+<div class="intro">
+<h1>David's 80th in Key West</h1>
+<p class="by">Planned by Holly &amp; Jay</p>
+<p class="lede">Golf and a birthday party in Spring Hill, then the whole crew flies to Key West for three nights at La Concha on Duval Street. We'll finish with St.&nbsp;Patrick's Day on the 17th.</p>
+<div class="cta"><a class="btn" href="#book">Book your room</a><a class="btn ghost" href="#rsvp">RSVP</a><a class="btn ghost" href="#plan">See the plan</a></div>
+</div>
+<div class="scene" aria-hidden="true">
+<svg viewBox="0 0 1200 420" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--sky1)"/><stop offset="1" style="stop-color:var(--sky2)"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" style="stop-color:var(--sun)" stop-opacity=".85"/><stop offset="1" style="stop-color:var(--sun)" stop-opacity="0"/></radialGradient>
+<linearGradient id="seag" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--w1)"/><stop offset="1" style="stop-color:var(--w2)"/></linearGradient>
+<pattern id="win" x="652" y="176" width="27" height="26" patternUnits="userSpaceOnUse"><rect x="6" y="5" width="15" height="15" rx="2" style="fill:var(--trim)"/><rect x="6" y="5" width="15" height="5" rx="2" fill="#7fc4c8" opacity=".55"/></pattern>
+<g id="palm">
+<path d="M0 0 C4 -60 18 -120 14 -170" fill="none" style="stroke:var(--trunk)" stroke-width="11" stroke-linecap="round"/>
+<path d="M0 0 C4 -60 18 -120 14 -170" fill="none" stroke="#000" stroke-opacity=".18" stroke-width="11" stroke-dasharray="3 10"/>
+<g style="fill:var(--frond)">
+<path d="M14 -170 C-20 -196 -58 -190 -86 -160 C-52 -176 -22 -174 14 -164Z"/>
+<path d="M14 -170 C-14 -150 -40 -120 -52 -86 C-30 -118 -10 -142 16 -164Z"/>
+<path d="M14 -170 C48 -198 88 -192 112 -162 C80 -178 48 -176 14 -164Z"/>
+<path d="M14 -170 C44 -152 66 -124 76 -90 C56 -120 38 -144 12 -164Z"/>
+<path d="M14 -170 C6 -206 24 -232 52 -240 C34 -220 26 -196 18 -168Z"/>
+<path d="M14 -170 C-6 -204 -34 -222 -62 -222 C-38 -212 -14 -194 10 -166Z"/>
+</g>
+<path d="M14 -170 C48 -198 88 -192 112 -162 C80 -184 46 -184 14 -168Z" fill="#fff" opacity=".12"/>
+<circle cx="10" cy="-164" r="7" style="fill:var(--trunk)"/><circle cx="20" cy="-162" r="6" style="fill:var(--trunk)"/>
+</g>
+</defs>
+<rect width="1200" height="420" fill="url(#sky)"/>
+<circle cx="330" cy="262" r="150" fill="url(#glow)"/>
+<circle cx="330" cy="262" r="56" style="fill:var(--sun)"/>
+<ellipse cx="120" cy="287" rx="110" ry="6" style="fill:var(--far)"/>
+<ellipse cx="520" cy="286" rx="70" ry="4" style="fill:var(--far)"/>
+<rect y="285" width="1200" height="135" fill="url(#seag)"/>
+<g style="fill:var(--sun)" opacity=".6"><rect x="286" y="294" width="88" height="3" rx="1.5"/><rect x="296" y="304" width="68" height="3" rx="1.5"/><rect x="306" y="315" width="48" height="3" rx="1.5"/><rect x="314" y="327" width="32" height="3" rx="1.5"/><rect x="320" y="340" width="20" height="3" rx="1.5"/></g>
+<g fill="#fff" opacity=".28"><rect x="40" y="312" width="70" height="2" rx="1"/><rect x="140" y="336" width="54" height="2" rx="1"/><rect x="430" y="322" width="60" height="2" rx="1"/><rect x="60" y="372" width="90" height="2" rx="1"/><rect x="250" y="390" width="70" height="2" rx="1"/></g>
+<g transform="translate(170 318)"><path d="M-34 0 L34 0 L24 12 L-26 12Z" style="fill:var(--trim)"/><path d="M0 -4 L0 -78 L36 -6Z" style="fill:var(--trim)"/><path d="M-4 -6 L-4 -62 L-30 -8Z" style="fill:var(--trim)" opacity=".8"/><path d="M-26 12 L24 12 L18 16 L-22 16Z" fill="#000" opacity=".15"/></g>
+<path d="M470 352 C540 336 600 340 660 344 L1200 334 L1200 420 L430 420Z" style="fill:var(--sand)"/>
+<path d="M640 350 L810 350 L880 364 L700 364Z" fill="#000" opacity=".12"/>
+<rect x="670" y="132" width="110" height="30" style="fill:var(--hotel)"/>
+<text x="725" y="152" text-anchor="middle" font-family="Work Sans, system-ui, sans-serif" font-weight="700" font-size="14" letter-spacing="1.5" style="fill:var(--trim)">LA CONCHA</text>
+<rect x="688" y="120" width="74" height="10" rx="3" style="fill:var(--trim)"/>
+<line x1="725" y1="84" x2="725" y2="120" style="stroke:var(--trim)" stroke-width="3"/>
+<path d="M727 86 L752 93 L727 100Z" style="fill:var(--pinkd)"/>
+<rect x="640" y="160" width="170" height="190" style="fill:var(--hotel)"/>
+<rect x="790" y="160" width="20" height="190" style="fill:var(--hotels)"/>
+<rect x="640" y="160" width="5" height="190" fill="#fff" opacity=".3"/>
+<rect x="634" y="154" width="182" height="9" style="fill:var(--trim)"/>
+<rect x="652" y="176" width="135" height="156" fill="url(#win)"/>
+<path d="M706 350 L706 334 Q725 318 744 334 L744 350Z" style="fill:var(--trim)"/>
+<use href="#palm" transform="translate(598 352)"/>
+<use href="#palm" transform="translate(905 350) scale(1.15)"/>
+<use href="#palm" transform="translate(1030 356) scale(.82)"/>
+<path d="M240 260 Q560 20 1130 70" fill="none" style="stroke:var(--ink)" stroke-opacity=".35" stroke-width="3" stroke-dasharray="2 11" stroke-linecap="round"/>
+<g transform="translate(579 103) rotate(-14)"><g class="plane" style="fill:var(--ink)" opacity=".82"><path d="M-28 0 Q-28 -4 -20 -4 L18 -4 Q30 -3 32 0 Q30 3 18 4 L-20 4 Q-28 4 -28 0Z"/><path d="M-2 -3 L-14 -24 L-6 -24 L10 -3Z"/><path d="M-2 3 L-14 24 L-6 24 L10 3Z"/><path d="M-22 -2 L-30 -13 L-25 -13 L-16 -2Z"/></g></g>
+</svg>
+</div>
+<section class="facts" aria-label="The week at a glance">
+<h2>The week at a glance</h2>
+<ol class="glance">
+<li><span class="gd">Sat 3/13</span><span>Golf or pool day (optional)</span><span class="gp">Spring Hill</span></li>
+<li><span class="gd">Sun 3/14</span><span>David's 80th birthday party</span><span class="gp">Spring Hill</span></li>
+<li><span class="gd">Mon 3/15</span><span>Fly to Key West together</span><span class="gp">Key West</span></li>
+<li><span class="gd">Tue 3/16</span><span>Sail, snorkel, shopping or pool, then group dinner</span><span class="gp">Key West</span></li>
+<li><span class="gd">Wed 3/17</span><span>St. Patrick's Day bar crawl</span><span class="gp">Key West</span></li>
+<li><span class="gd">Thu 3/18</span><span>Head home</span><span class="gp">Key West</span></li>
+</ol>
+<p class="gnote">Book your La Concha room by February 15. <a href="#plan">See the full plan</a></p>
+</section>
+</header>
+
+<style>
+.why{background:var(--card)}
+.why .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start}
+.why .lbl{font-weight:600;font-size:16px;color:var(--pinkd);margin:0 0 10px}
+.why h2{font-size:clamp(28px,3.4vw,38px);line-height:1.2;margin:0}
+.why .sig{font-weight:600;margin:16px 0 0}
+.why .pts{display:grid;gap:20px}
+.why .pt h3{font-size:22px;margin:0 0 4px}
+.why .pt p{margin:0;color:var(--mut)}
+@media(max-width:820px){.why .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="why band" id="why"><div class="wrap">
+<div>
+<p class="lbl">Why we're doing this</p>
+<h2>David is turning 80, and we want to celebrate him the right way: with the people he loves, all together and having a good time, for a few easy days instead of a few hours.</h2>
+<p class="sig">Holly &amp; Jay</p>
+</div>
+<div class="pts">
+<div class="pt"><h3>Nothing is mandatory</h3><p>We planned this so nobody has to do anything they won't enjoy. The golf and pool day, the boat and the bar crawl are all optional. Do as much or as little as you like.</p></div>
+<div class="pt"><h3>Why one hotel</h3><p>We chose one hotel instead of several Airbnbs. Everyone gets their own room and privacy when they want it, but we're all steps from each other and right in the middle of downtown Key West. Staying close together also saves on cabs and rental cars.</p></div>
+<div class="pt"><h3>Keep it easy</h3><p>We're handling the planning. You just book your room and flight, send your RSVP and show up.</p></div>
+<div class="pt"><h3>Celebrate David</h3><p>Tell the stories, raise a glass and help make his 80th one to remember.</p></div>
+</div>
+</div></section>
+
+
+<style>
+.days{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.days li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:24px;padding:22px 0;border-bottom:1px solid var(--line)}
+.days .d{font-family:"Abril Fatface",Georgia,serif;font-size:44px;line-height:1}
+.days .d small{display:block;font:600 14px/1.3 "Work Sans",system-ui,sans-serif;color:var(--mut);margin-top:6px}
+.days h3{margin-bottom:8px}
+.days p{max-width:62ch}
+.days .soon{font-size:14px;color:var(--mut);margin:0}
+.group{font:600 15px/1.3 "Work Sans",system-ui,sans-serif;color:var(--pinkd);margin:34px 0 10px}
+.group:first-of-type{margin-top:6px}
+.paddy .d,.paddy h3{color:var(--grn)}
+.paddy h3 svg{width:22px;height:22px;vertical-align:-2px;margin-left:6px;fill:var(--grn)}
+.slot{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:4px 14px;padding:10px 0;border-top:1px dashed var(--line)}
+.days h3+.slot{border-top:0;padding-top:4px}
+.sl{font-weight:700;font-size:15px;color:var(--sea);padding-top:2px}
+.paddy .sl{color:var(--grn)}
+.slot p{margin:0 0 8px}
+.slot p:last-child{margin-bottom:0}
+.slot+.soon{margin-top:10px}
+@media(max-width:600px){.slot{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.days li{grid-template-columns:minmax(0,1fr);gap:6px}.days .d{display:flex;align-items:baseline;gap:10px;font-size:36px}.days .d small{display:inline;margin:0;font-size:15px}}
+</style>
+<section class="band" id="plan"><div class="wrap">
+<h2>The plan</h2>
+<p style="color:var(--mut);max-width:60ch">Holly and Jay are planning the whole trip. Only the flight and the hotel are set so far. We'll add times and details here as they firm up.</p>
+<p class="group">The weekend before</p>
+<ol class="days">
+<li><div class="d">13<small>Saturday, March</small></div><div><h3>Golf and pool day (optional)</h3>
+<div class="slot"><span class="sl">Day</span><div><p><b>Both are optional.</b> Join in if you're in town and feel like it, or take the day for yourself.</p><p><b>Golf around Spring Hill.</b> Jay is lining up tee times for anyone who wants to play.</p><p><b>Pool day.</b> While the golfers play, anyone who wants can hang out at the pool at Becky &amp; David's.</p></div></div>
+<div class="slot"><span class="sl">Dinner</span><div><p><b>Dinner together.</b> Location coming soon.</p></div></div>
+<p class="soon">Course, tee times and dinner location coming soon.</p></div></li>
+<li><div class="d">14<small>Sunday, March</small></div><div><h3>David's 80th birthday party</h3>
+<div class="slot"><span class="sl">Party</span><div><p>The big celebration in Spring Hill, Florida, before we head south.</p></div></div>
+<p class="soon">Exact location and time coming soon.</p></div></li>
+</ol>
+<p class="group">Key West</p>
+<ol class="days">
+<li><div class="d">15<small>Monday, March</small></div><div><h3>Fly down together</h3>
+<div class="slot"><span class="sl">Morning</span><div><p><b>Breeze flight MX 2442</b> from Tampa (TPA) to Key West (EYW). It leaves at 11:05 a.m. and lands at 12:19 p.m. Get to the Tampa airport about 90 minutes early. Coming from Spring Hill? It's about 45 minutes to the airport, so leave by about 8:30 a.m.</p><p><b>Flying in from somewhere else?</b> Try to land in Key West around midday, close to when our group gets in, so you can ride the van with us. Put your flight times in the RSVP.</p><p><a class="btn" href="https://www.flybreeze.com">Book on flybreeze.com</a></p></div></div>
+<div class="slot"><span class="sl">Day</span><div><p>A van takes the group from the airport to La Concha. Rooms are ready at 4 p.m., so we'll leave our bags with the front desk (they charge a small fee) and head out for lunch.</p></div></div>
+<div class="slot"><span class="sl">Dinner</span><div><p><b>On your own.</b> Explore, rest up or grab a bite wherever you like.</p></div></div>
+</div></li>
+<li><div class="d">16<small>Tuesday, March</small></div><div><h3>Sail, snorkel, shopping or pool, then group dinner</h3>
+<div class="slot"><span class="sl">Morning</span><div><p><b>Pick your day:</b> a sail or snorkel trip with the group, or a shopping and pool-lounging day in town.</p></div></div>
+<div class="slot"><span class="sl">Day</span><div><p>Free time. Not a boat person? Stay in town and shop, walk Old Town or relax by the pool. <a href="#shop">See shopping ideas</a>.</p></div></div>
+<div class="slot"><span class="sl">Dinner</span><div><p><b>Group dinner night.</b> We'll all sit down together to celebrate David.</p></div></div>
+<p class="soon">Boat, restaurant and times coming soon.</p></div></li>
+<li class="paddy"><div class="d">17<small>Wednesday, March</small></div><div><h3>St. Patrick's Day on Duval<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="5"/><circle cx="6.5" cy="12.5" r="5"/><circle cx="17.5" cy="12.5" r="5"/><path d="M11 13h2l1 10h-2z"/></svg></h3>
+<div class="slot"><span class="sl">Morning</span><div><p><b>Wear green.</b> <span id="merch">We'll have shirts and other gear to wear for the day. <span id="merchSoon">The link to order is coming soon.</span></span></p></div></div>
+<div class="slot"><span class="sl">Day</span><div><p><b>Bar crawl on Duval Street</b> to toast David's 80th. Willie T's, Fogarty's and the Bull &amp; Whistle are a few minutes' walk from the hotel, and the Green Parrot is about five.</p></div></div>
+<div class="slot"><span class="sl">Dinner</span><div><p><b>No sit-down meal.</b> We'll snack and eat our way along as we crawl, so come hungry.</p></div></div>
+<p class="soon">Starting time and route coming soon.</p></div></li>
+<li><div class="d">18<small>Thursday, March</small></div><div><h3>Head home</h3>
+<div class="slot"><span class="sl">Morning</span><div><p><b>Check out by 11 a.m.</b></p></div></div>
+<div class="slot"><span class="sl">Day</span><div><p>Everyone flies home on their own schedule. Take a taxi from the hotel to the Key West airport. It's about 10 minutes, and the front desk can call one for you.</p></div></div>
+</div></li>
+</ol>
+</div></section>
+
+<style>
+.sign{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start;border:3px solid var(--hotel);border-radius:24px;padding:clamp(20px,4vw,40px);background:var(--card)}
+.sign>svg{width:clamp(110px,16vw,190px);height:auto;display:block}
+.sign .lbl{font-weight:600;font-size:16px;color:var(--pinkd);margin:0 0 6px}
+.sign h2{font-size:clamp(40px,6.4vw,64px);margin:0 0 12px}
+.sign .addr{font-size:clamp(20px,2.4vw,24px);font-weight:600;line-height:1.35;margin:0 0 6px}
+.sign .ph{font-size:18px;margin:0 0 18px}
+.sign .ph a{font-weight:600;white-space:nowrap}
+.sign .row{display:flex;flex-wrap:wrap;gap:10px}
+.sign .meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 24px;margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}
+.sign .meta b{display:block;font-size:15px;color:var(--mut);font-weight:600}
+.sign.sm{margin-top:18px;border-color:var(--sea);background:var(--bg)}
+.sign.sm h2{font-size:clamp(28px,3.8vw,40px)}
+.sign.sm>svg{width:clamp(90px,12vw,140px)}
+@media(min-width:1100px){.sign .meta{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:560px){.sign{grid-template-columns:minmax(0,1fr)}.sign>svg{width:88px}.sign .meta{grid-template-columns:minmax(0,1fr)}.sign .row .btn{flex:1 1 100%}}
+</style>
+<section class="band" id="hotel"><div class="wrap">
+<div class="sign">
+<svg viewBox="0 0 120 150" aria-hidden="true">
+<defs><pattern id="win2" x="26" y="40" width="16" height="16" patternUnits="userSpaceOnUse"><rect x="3" y="3" width="10" height="10" rx="1.5" style="fill:var(--trim)"/></pattern></defs>
+<path d="M14 142 L106 142 L118 148 L22 148Z" fill="#000" opacity=".12"/>
+<line x1="60" y1="0" x2="60" y2="14" style="stroke:var(--ink)" stroke-width="2" stroke-opacity=".5"/>
+<path d="M61 1 L74 5 L61 9Z" style="fill:var(--pinkd)"/>
+<rect x="36" y="9" width="48" height="6" rx="2" style="fill:var(--trim)"/>
+<rect x="28" y="15" width="64" height="16" style="fill:var(--hotel)"/>
+<rect x="14" y="30" width="92" height="112" style="fill:var(--hotel)"/>
+<rect x="96" y="30" width="10" height="112" style="fill:var(--hotels)"/>
+<rect x="10" y="27" width="100" height="6" style="fill:var(--trim)"/>
+<rect x="26" y="40" width="64" height="90" fill="url(#win2)"/>
+<path d="M50 142 L50 132 Q60 124 70 132 L70 142Z" style="fill:var(--trim)"/>
+</svg>
+<div>
+<p class="lbl">Where we're staying in Key West (March 15–18)</p>
+<h2>La Concha Key West</h2>
+<p class="addr">430 Duval Street<br>Key West, FL 33040</p>
+<p class="ph">Hotel phone: <a href="tel:+13052962991">(305) 296-2991</a></p>
+<div class="row"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=La+Concha+Key+West+430+Duval+Street+Key+West+FL+33040">Open in Maps</a><a class="btn ghost" href="tel:+13052962991">Call the hotel</a></div>
+<div class="meta">
+<div><b>Look for</b>The tall pink hotel in the middle of Duval Street</div>
+<div><b>Check-in</b>4 p.m. Monday, March 15</div>
+<div><b>Check-out</b>11 a.m. Thursday, March 18</div>
+<div><b>Our group name</b>David's 80th Birthday Party</div>
+</div>
+</div>
+</div>
+<div class="sign sm">
+<svg viewBox="0 0 120 150" aria-hidden="true">
+<defs><pattern id="win3" x="24" y="66" width="18" height="18" patternUnits="userSpaceOnUse"><rect x="3" y="4" width="12" height="10" rx="1.5" style="fill:var(--trim)"/></pattern></defs>
+<path d="M8 142 L112 142 L120 148 L16 148Z" fill="#000" opacity=".12"/>
+<rect x="10" y="56" width="100" height="86" style="fill:var(--sea)"/>
+<rect x="100" y="56" width="10" height="86" fill="#000" opacity=".18"/>
+<rect x="4" y="50" width="112" height="8" style="fill:var(--trim)"/>
+<rect x="24" y="66" width="72" height="54" fill="url(#win3)"/>
+<rect x="48" y="122" width="24" height="20" style="fill:var(--trim)"/>
+</svg>
+<div>
+<p class="lbl">Where to stay in Spring Hill (the weekend before)</p>
+<h2>Fairfield Inn &amp; Suites Brooksville Suncoast Parkway</h2>
+<p class="addr">14082 Cortez Boulevard<br>Brooksville, FL 34613</p>
+<p class="ph">Hotel phone: <a href="tel:+13523063150">(352) 306-3150</a></p>
+<div class="row"><a class="btn off" id="springBtn" role="link" aria-disabled="true">Group booking link coming soon</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Fairfield+Inn+and+Suites+Brooksville+Suncoast+Parkway+14082+Cortez+Boulevard">Open in Maps</a><a class="btn ghost" href="tel:+13523063150">Call the hotel</a></div>
+<div class="meta">
+<div><b>Who it's for</b>Anyone flying in for the Spring Hill weekend</div>
+<div><b>From Tampa airport</b>About 45 minutes by car</div>
+<div><b>Check-in / check-out</b>3 p.m. / 12 noon</div>
+<div><b>Included</b>Free parking and free breakfast</div>
+</div>
+<p id="springNote" style="font-size:15px;color:var(--mut);margin:14px 0 0">We're setting up a group room block here. Please wait for our group link before you book so you get the group rate.</p>
+</div>
+</div>
+</div></section>
+
+<style>
+.book{background:var(--pink)}
+.book .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:start}
+.book .note{font-size:14px;margin-top:12px}
+.steps{margin:0 0 20px;padding-left:1.3em}
+.steps li{margin-bottom:10px;padding-left:4px}
+.panel{background:var(--bg);border-radius:18px;padding:clamp(20px,3vw,30px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.panel h3{margin-bottom:10px}
+.panel ul{margin:0;padding-left:1.1em}
+.panel li{margin-bottom:8px}
+@media(max-width:1099px){.book .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.panel{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="book band" id="book"><div class="wrap">
+<div>
+<h2>Book at the group rate</h2>
+<p>Everyone books their own room at La Concha through our group link. Here's how:</p>
+<ol class="steps">
+<li><b>Tap the booking button below.</b> It opens La Concha's page with our group rate.</li>
+<li><b>Pick your dates and room.</b> Choose March 15 to 18, or add up to three nights before or after. Then pick King or Two Queen.</li>
+<li><b>Enter a credit card</b> to hold the room.</li>
+<li><b>Keep the confirmation email</b> La Concha sends you.</li>
+</ol>
+<a id="bookBtn" class="btn off" role="link" aria-disabled="true">Booking link coming soon</a>
+<p class="note" id="bookNote">The link goes live once the hotel contract is signed. We'll post it here.</p>
+</div>
+<div class="panel">
+<div><h3>What's included</h3><ul>
+<li>$509 a night, King or Two Queen</li>
+<li>No destination fee</li>
+<li>Free parking (normally $45 a day)</li>
+<li>The only extra is 12.5% tax, so about $573 a night all in</li>
+<li>Same rate for up to three nights before or after, if rooms are open</li>
+<li>A free mojito tasting every day at the hotel's Tropicado Bar</li>
+<li>Free bike rentals, when bikes are available</li>
+</ul></div>
+<div><h3>Good to know</h3><ul>
+<li>Book by Monday, February 15, 2027. After that, unbooked rooms go back on sale and the group rate isn't guaranteed.</li>
+<li>Free cancellation up to 48 hours before arrival. After that, or if you don't show, you're charged one night plus tax.</li>
+<li>Check-in 4 p.m., check-out 11 a.m. Late check-out, if the hotel can do it, is $75.</li>
+<li>Leaving early? Changing your dates after you check in costs $75.</li>
+<li>Hotel phone: <span style="white-space:nowrap">(305) 296-2991</span>. Mention David's 80th birthday group.</li>
+</ul></div>
+</div>
+</div></section>
+
+<style>
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.cols h3{margin-bottom:8px}
+@media(max-width:820px){.cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="travel"><div class="wrap">
+<h2>Getting there</h2>
+<p class="group" style="margin-top:4px">The weekend in Spring Hill</p>
+<div class="cols">
+<div><h3>Fly into Tampa</h3><p><b>Tampa International (TPA) is the airport to use.</b> It's the closest big airport to Spring Hill, and it's where our group flight to Key West leaves from on Monday.</p></div>
+<div><h3>Tampa to Spring Hill</h3><p>Spring Hill is about a <b>45-minute ride</b> north of the Tampa airport. Plan to get in before Saturday's golf and pool day.</p></div>
+<div><h3>Where to stay</h3><p>We're setting up a room block at the <b>Fairfield Inn &amp; Suites Brooksville Suncoast Parkway</b>, 14082 Cortez Boulevard. Let us know in the RSVP if you'll need a room. <a href="#hotel">See the hotel details</a>.</p></div>
+</div>
+<p class="group">Key West</p>
+<div class="cols">
+<div><h3>The flight</h3><p>Book <b>Breeze flight MX 2442</b> on Monday, March 15: Tampa (TPA) at 11:05 a.m. to Key West (EYW) at 12:19 p.m. It's a nonstop of about an hour and 15 minutes. When we checked in early December, one-way fares were around $115 to $120 and can go up, so book soon.</p><p><a class="btn" href="https://www.flybreeze.com">Book on flybreeze.com</a></p></div>
+<div><h3>Airport and hotel</h3><p><b>Arriving:</b> A van will meet the group after flight MX 2442 lands and take us to La Concha, about 4 miles away. Not flying from Tampa? Try to land around midday, close to when our group gets in, so you can ride with us. If you land much earlier or later, a taxi takes about 10 minutes.</p><p><b>Going home:</b> Everyone books their own return flight. Take a taxi from the hotel to the airport, and ask the front desk to call one.</p></div>
+<div><h3>Driving down?</h3><p>Parking at La Concha is free for our group. Just let the front desk know you're with David's 80th.</p></div>
+</div>
+</div></section>
+
+<style>
+.rs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:clamp(24px,4vw,48px);align-items:start}
+form{display:grid;gap:16px}
+label,legend{font-weight:600;font-size:15px}
+.f{display:grid;gap:6px}
+input[type=text],select,textarea{font:16px/1.4 "Work Sans",system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:11px 12px;min-height:46px;width:100%}
+textarea{min-height:88px;resize:vertical}
+fieldset{border:1.5px solid var(--line);border-radius:12px;padding:10px 14px 6px;margin:0}
+.ck{display:flex;gap:12px;align-items:center;min-height:44px;font-weight:500;cursor:pointer}
+.ck input{width:20px;height:20px;accent-color:var(--sea);flex:none}
+.out{background:var(--card);border-radius:18px;padding:22px}
+.out pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.5 "Work Sans",system-ui,sans-serif;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px;margin:0 0 14px}
+.out .row{display:flex;flex-wrap:wrap;gap:10px}
+.out .tiny{font-size:14px;color:var(--mut);margin:12px 0 0}
+#status{font-weight:600;min-height:1.5em;margin:10px 0 0}
+@media(min-width:900px){.out{position:sticky;top:72px}}
+@media(max-width:760px){.rs{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="rsvp"><div class="wrap">
+<h2>Let Holly &amp; Jay know you're in</h2>
+<p id="rsvpIntro" style="color:var(--mut);max-width:62ch">Fill this out and send it to Jay as a text. It helps with tee times, the van, the boat and the dinner count. Book your hotel room separately with the group link above.</p>
+<div id="formWrap" hidden>
+<a class="btn" id="formBtn" href="#rsvp" style="font-size:18px;min-height:56px;padding:0 30px">Fill out the RSVP form</a>
+<p style="font-size:15px;color:var(--mut);margin-top:12px">It opens a short Google Form and takes about two minutes. No sign-in needed.</p>
+</div>
+<div class="rs" id="textWrap">
+<form id="rsvpForm" autocomplete="on">
+<div class="f"><label for="r-names">Who's coming?</label><input type="text" id="r-names" placeholder="Names of everyone in your party"></div>
+<div class="f"><label for="r-room">Room type at La Concha</label><select id="r-room"><option>King bed</option><option>Two Queen beds</option><option>Not sure yet</option><option>Staying somewhere else</option></select></div>
+<fieldset><legend>Count us in for</legend>
+<label class="ck"><input type="checkbox" value="Golf (Sat 3/13)">Golf, Saturday 3/13</label>
+<label class="ck"><input type="checkbox" value="Pool day at Becky &amp; David's (Sat 3/13)">Pool day at Becky &amp; David's, Saturday 3/13</label>
+<label class="ck"><input type="checkbox" value="Dinner (Sat 3/13)">Dinner, Saturday 3/13</label>
+<label class="ck"><input type="checkbox" value="Birthday party (Sun 3/14)">Birthday party, Sunday 3/14</label>
+<label class="ck"><input type="checkbox" value="Group flight to Key West (Mon 3/15)">Group flight to Key West, Monday 3/15</label>
+<label class="ck"><input type="checkbox" value="Sail or snorkel (Tue 3/16)">Sail or snorkel, Tuesday 3/16</label>
+<label class="ck"><input type="checkbox" value="Group dinner (Tue 3/16)">Group dinner, Tuesday 3/16</label>
+<label class="ck"><input type="checkbox" value="St. Patrick's Day crawl (Wed 3/17)">St. Patrick's Day crawl, Wednesday 3/17</label>
+</fieldset>
+<div class="f"><label for="r-spring">Need a hotel room in Spring Hill?</label><select id="r-spring"><option>No, I have a place to stay</option><option>Yes, I'd like a room</option><option>Not sure yet</option></select></div>
+<div class="f"><label for="r-extra">Extra nights in Key West?</label><select id="r-extra"><option>No, just March 15–18</option><option>Arriving early</option><option>Staying later</option><option>Both</option></select></div>
+<div class="f"><label for="r-notes">Anything else?</label><textarea id="r-notes" placeholder="Flight times if you're not on the group flight, dietary needs, questions"></textarea></div>
+</form>
+<div class="out" aria-live="polite">
+<h3 style="margin-bottom:10px">Your text to Jay</h3>
+<pre id="msg"></pre>
+<div class="row"><a class="btn" id="smsBtn" href="sms:+12027909990">Text it to Jay</a><button class="btn ghost" type="button" id="copyBtn">Copy message</button></div>
+<p id="status"></p>
+<p class="tiny">If your messages app doesn't open, copy the text and send it to Jay at <span style="white-space:nowrap">(202) 790-9990</span>.</p>
+</div>
+</div>
+</div></section>
+
+
+<style>
+.todo{background:var(--card)}
+.ideas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.idea{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:20px}
+.idea h3{font-size:22px;margin-bottom:6px}
+.idea p{margin:0;color:var(--mut)}
+@media(max-width:900px){.ideas{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.ideas{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="todo band" id="todo"><div class="wrap">
+<h2>Things to do on your own time</h2>
+<p style="color:var(--mut);max-width:60ch">A few easy picks close to the hotel. In March, book boats and tours ahead.</p>
+<div class="ideas">
+<div class="idea"><h3>Sunset at Mallory Square</h3><p>Street performers and a crowd that cheers the sun down every evening. About a 10-minute walk.</p></div>
+<div class="idea"><h3>The rooftop at La Concha</h3><p>Pool deck and bar on the roof, with views over Old Town. No walking required.</p></div>
+<div class="idea"><h3>Hemingway Home</h3><p>His house and gardens, still home to dozens of six-toed cats.</p></div>
+<div class="idea"><h3>Key West Lighthouse</h3><p>Climb to the top for views over the whole island. It's across the street from the Hemingway Home.</p></div>
+<div class="idea"><h3>Fort Zachary Taylor beach</h3><p>The best swimming beach on the island, with shade trees and a Civil War-era fort.</p></div>
+<div class="idea"><h3>Southernmost Point</h3><p>The striped buoy that marks 90 miles to Cuba. Go early to skip the photo line.</p></div>
+</div>
+</div></section>
+
+<style>
+.shop{background:var(--bg)}
+.shop .intro{color:var(--mut);max-width:64ch}
+.loop{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);background:var(--sea);color:#fff;border-radius:22px;padding:clamp(20px,3.5vw,36px);margin:18px 0 34px}
+.loop h3{font-size:26px;margin-bottom:8px}
+.loop ol{margin:0;padding-left:1.3em}
+.loop li{margin-bottom:10px;padding-left:4px}
+.loop .tips p{margin:0 0 10px}
+.loop .tips b{display:block}
+@media(max-width:760px){.loop{grid-template-columns:minmax(0,1fr)}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.chip{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:600 15px/1 "Work Sans",system-ui,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip:focus-visible{outline:3px solid var(--pinkd);outline-offset:2px}
+.stores{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.store{display:flex;flex-direction:column;background:var(--card);border-radius:16px;padding:18px 18px 16px}
+@media(max-width:560px){.store{padding:14px 16px 12px}.store .ds{margin-bottom:8px}.stores{gap:10px}}
+.store .k{font-size:14px;font-weight:600;color:var(--pinkd);margin:0 0 4px}
+.store h3{font-size:22px;margin:0 0 6px}
+.store .ad{font-weight:600;margin:0 0 6px}
+.store .ds{color:var(--mut);margin:0 0 12px}
+.store .ft{margin-top:auto;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}
+.store .w{font-size:14px;font-weight:600;color:var(--sea)}
+.store .m{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid currentColor;font-weight:600;font-size:14px;text-decoration:none}
+#shopCount{font-size:14px;color:var(--mut);margin:0 0 12px}
+@media(max-width:900px){.stores{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.stores{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="shop band" id="shop"><div class="wrap">
+<h2>Shopping guide</h2>
+<p class="intro">For anyone staying in town on Tuesday, or anytime. Almost everything is a walk from La Concha. Tap "Map" on any store for directions on your phone.</p>
+
+<div class="loop">
+<div>
+<h3>An easy shopping walk</h3>
+<ol>
+<li><b>Leave La Concha and walk Duval toward the water.</b> It's the busy end, with T-shirt shops, galleries and souvenirs the whole way.</li>
+<li><b>Mallory Square and Clinton Square Market</b> at the end of Duval, on Front Street. Sponges, hats, sunglasses and gifts.</li>
+<li><b>The Historic Seaport,</b> a short walk along the harbor. Boutiques, a surf shop and Key lime pie at Kermit's.</li>
+<li><b>Walk back on Caroline or Greene Street</b> for quieter shops and galleries.</li>
+<li><b>After lunch, head the other way on Duval,</b> past the hotel, for Kilwins fudge, Birkenstock, Hot Hats and the galleries further down.</li>
+</ol>
+</div>
+<div class="tips">
+<h3>Good to know</h3>
+<p><b>Hours</b>Most Duval Street shops open around 9 or 10 a.m. and stay open into the evening.</p>
+<p><b>Prices</b>Shops on the side streets are often cheaper than on Duval.</p>
+<p><b>Getting around</b>Wear comfortable shoes. If your feet give out, taxis and pedicabs are easy to find on Duval.</p>
+<p><b>Lost?</b>The hotel is at 430 Duval Street. Look for the tall pink building.</p>
+</div>
+</div>
+
+<div class="chips" role="group" aria-label="Filter stores">
+<button class="chip" type="button" data-f="all" aria-pressed="true">All</button>
+<button class="chip" type="button" data-f="area" aria-pressed="false">Shopping areas</button>
+<button class="chip" type="button" data-f="kw" aria-pressed="false">Key West classics</button>
+<button class="chip" type="button" data-f="cloth" aria-pressed="false">Clothing</button>
+<button class="chip" type="button" data-f="thrift" aria-pressed="false">Thrift and vintage</button>
+<button class="chip" type="button" data-f="kids" aria-pressed="false">Babies and kids</button>
+<button class="chip" type="button" data-f="art" aria-pressed="false">Art</button>
+<button class="chip" type="button" data-f="treat" aria-pressed="false">Treats</button>
+</div>
+<p id="shopCount" aria-live="polite"></p>
+
+<div class="stores" id="stores">
+<div class="store" data-c="area"><p class="k">Shopping area</p><h3>Duval Street</h3><p class="ad">Right outside the hotel</p><p class="ds">The main strip, about a mile and a quarter long, lined with shops, galleries and bars.</p><div class="ft"><span class="w">Steps away</span><a class="m" href="https://www.google.com/maps/search/?api=1&amp;query=Duval+Street+Key+West+FL">Map</a></div></div>
+<div class="store" data-c="area"><p class="k">Shopping area</p><h3>Mallory Square and Clinton Square Market</h3><p class="ad">291 Front Street</p><p class="ds">A small indoor market with souvenirs, sunglasses and clothing, next to the sunset spot.</p><div class="ft"><span class="w">Short walk</span><a class="m" href="https://www.google.com/maps/search/?api=1&amp;query=Clinton+Square+Market+291+Front+Street+Key+West+FL">Map</a></div></div>
+<div class="store" data-c="area"><p class="k">Shopping area</p><h3>Historic Seaport</h3><p class="ad">The harbor, a few blocks from Duval</p><p class="ds">Waterfront boutiques, a surf shop, galleries and Key lime pie.</p><div class="ft"><span class="w">Short walk</span><a class="m" href="https://www.google.com/maps/search/?api=1&amp;query=Key+West+Historic+Seaport">Map</a></div></div>
+<div class="store" data-c="area"><p class="k">Shopping area</p><h3>Bahama Village</h3><p class="ad">Around Petronia Street</p><p class="ds">A colorful historic neighborhood with small local shops.</p><div class="ft"><span class="w">Short walk</span><a class="m" href="https://www.google.com/maps/search/?api=1&amp;query=Bahama+Village+Key+West+FL">Map</a></div></div>
+<div class="store" data-c="area"><p class="k">Shopping area</p><h3>Whitehead Street</h3><p class="ad">One block west of Duval</p><p class="ds">A calmer street with boutiques and resale.</p><div class="ft"><span class="w">Short walk</span><a class="m" href="https://www.google.com/maps/search/?api=1&amp;query=Whitehead+Street+Key+West+FL">Map</a></div></div>
+<div class="store" data-c="area"><p class="k">Shopping area</p><h3>Old Town side streets</h3><p class="ad">Greene, Caroline, Eaton, Southard and Fleming</p><p class="ds">Quieter blocks off Duval with smaller boutiques and galleries.</p><div class="ft"><span class="w">Steps away</span><a class="m" href="https://www.google.com/maps/search/?api=1&amp;query=Old+Town+Key+West+FL">Map</a></div></div>
+
+<div class="store" data-c="kw"><p class="k">Key West classic</p><h3>Hot Hats</h3><p class="ad">901 Duval Street</p><p class="ds">A Key West hat shop for more than 30 years. Good for a sun hat on day one.</p><div class="ft"><span class="w">Longer walk</span><a class="m" href="https://www.google.com/maps/search/?api=1&amp;query=Hot+Hats+901+Duval+Street+Key+West+FL">Map</a></div></div>
+<div class="store" data-c="kw kids"><p class="k">Key West classic</p><h3>Salty Dog</h3><p class="ad">903 Simonton Street</p><p class="ds">The official Salty Dog T-shirts, plus apparel and gifts for the whole family and pets.</p><div class="ft"><span class="w">Longer walk</span><a class="m" href="https://www.google.com/maps/search/?api=1&amp;query=Salty+Dog+903+Simonton+Street+Key+West+FL">Map</a></div></div>
+<div class="store" data-c="kw treat"><p class="k">Key West classic</p><h3>Key West First Legal Rum Distillery</h3><p class="ad">105 Simonton Street</p><p class="ds">Rum tastings, bottles to take home, gifts and shirts.</p><div class="ft"><span class="w">Short walk</span><a class="m" href="https://www.google.com/maps/search/?api=1&amp;query=Key+West+First+Legal+Rum+Distillery+105+Simonton+Street">Map</a></div></div>
+<div class="store" data-c="kw"><p class="k">Key West classic</p><h3>Sponge Market</h3><p class="ad">At Mallory Square</p><p class="ds">Natural sponges from the island's old sponging trade, plus nautical gifts.</p><div class="ft"><span class="w">Short walk</span><a class="m" href="https://www.google.com/maps/search/?api=1&amp;query=Sponge+Market+Mallory+Square+Key+West">Map</a></div></div>
+
+<div class="store" data-c="cloth thrift"><p class="k">Clothing and resale</p><h3>Kirby's Closet</h3><p class="ad">218 Whitehead Street</p><p class="ds">Women's boutique with an upstairs loft of gently used designer clothes, shoes and bags.</p><div class="ft"><span class="w">Short walk</span><a class="m" href="https://www.google.com/maps/search/?api=1&amp;query=Kirby%27s+Closet+218+Whitehead+Street+Key+West+FL">Map</a></div></div>
+<div class="store" data-c="cloth"><p class="k">Clothing</p><h3>FLOAT Key West</h3><p class="ad">624 Whitehead Street</p><p class="ds">Bright resort wear, dresses and accessories.</p><div class="ft"><span class="w">Short walk</span><a class="m" href="https://www.google.com/maps/search/?api=1&amp;query=FLOAT+Key+West+624+Whitehead+Street">Map</a></div></div>
+<div class="store" data-c="cloth"><p class="k">Clothing</p><h3>Vignette</h3><p class="ad">Southard Street, one block off Duval</p><p class="ds">Women's boutique in a small cottage, known for linen.</p><div class="ft"><span class="w">Short walk</span><a class="m" href="https://www.google.com/maps/search/?api=1&amp;query=Vignette+boutique+Southard+Street+Key+West">Map</a></div></div>
+<div class="store" data-c="cloth"><p class="k">Clothing</p><h3>The Green Pineapple</h3><p class="ad">1130 Duval Street</p><p class="ds">Men's and women's clothing, jewelry and a small organic cafe.</p><div class="ft"><span class="w">Longer walk</span><a class="m" href="https://www.google.com/maps/search/?api=1&amp;query=The+Green+Pineapple+1130+Duval+Street+Key+West">Map</a></div></div>
+<div class="store" data-c="cloth"><p class="k">Shoes</p><h3>Birkenstock of Old Town</h3><p class="ad">612 Duval Street</p><p class="ds">Comfortable sandals, handy if your shoes start to pinch.</p><div class="ft"><span class="w">Steps away</span><a class="m" href="https://www.google.com/maps/search/?api=1&amp;query=Birkenstock+of+Old+Town+612+Duval+Street+Key+West">Map</a></div></div>
+<div class="store" data-c="cloth"><p class="k">Clothing</p><h3>Low Key Fashion House</h3><p class="ad">1022 Duval Street</p><p class="ds">An upscale boutique further down Duval.</p><div class="ft"><span class="w">Longer walk</span><a class="m" href="https://www.google.com/maps/search/?api=1&amp;query=Low+Key+Fashion+House+1022+Duval+Street+Key+West">Map</a></div></div>
+
+<div class="store" data-c="thrift"><p class="k">Thrift</p><h3>Salvation Army Thrift Store</h3><p class="ad">1924 Flagler Avenue</p><p class="ds">The island's classic thrift store: clothes, housewares and odds and ends. Closed Sundays.</p><div class="ft"><span class="w">Taxi, about 10 min</span><a class="m" href="https://www.google.com/maps/search/?api=1&amp;query=Salvation+Army+Thrift+Store+1924+Flagler+Avenue+Key+West">Map</a></div></div>
+<div class="store" data-c="thrift"><p class="k">Vintage</p><h3>Besame Mucho</h3><p class="ad">Bahama Village</p><p class="ds">Gifts, bath and body products, jewelry and vintage finds.</p><div class="ft"><span class="w">Short walk</span><a class="m" href="https://www.google.com/maps/search/?api=1&amp;query=Besame+Mucho+Key+West">Map</a></div></div>
+<div class="store" data-c="thrift"><p class="k">Vintage</p><h3>Boutique Alexandra</h3><p class="ad">Old Town</p><p class="ds">Vintage home decor, antiques and jewelry.</p><div class="ft"><span class="w">Ask the front desk</span><a class="m" href="https://www.google.com/maps/search/?api=1&amp;query=Boutique+Alexandra+Key+West">Map</a></div></div>
+
+<div class="store" data-c="kids"><p class="k">Babies and kids</p><h3>Gap Factory Store</h3><p class="ad">526–528 Duval Street</p><p class="ds">Baby and kids' clothes, plus adults'. Open 9 a.m. to 8 p.m. every day.</p><div class="ft"><span class="w">Steps away</span><a class="m" href="https://www.google.com/maps/search/?api=1&amp;query=Gap+Factory+Store+526+Duval+Street+Key+West">Map</a></div></div>
+<div class="store" data-c="kids cloth"><p class="k">Babies and kids</p><h3>Tucker's Provisions</h3><p class="ad">On Duval Street</p><p class="ds">Island-style clothes for men, women and kids, plus gifts.</p><div class="ft"><span class="w">Short walk</span><a class="m" href="https://www.google.com/maps/search/?api=1&amp;query=Tucker%27s+Provisions+Duval+Street+Key+West">Map</a></div></div>
+<div class="store" data-c="kids cloth"><p class="k">Babies and kids</p><h3>Shaddow &amp; Fish</h3><p class="ad">On Duval Street</p><p class="ds">Men's, women's and children's clothing, swimwear and gifts.</p><div class="ft"><span class="w">Short walk</span><a class="m" href="https://www.google.com/maps/search/?api=1&amp;query=Shaddow+and+Fish+Duval+Street+Key+West">Map</a></div></div>
+<div class="store" data-c="kids"><p class="k">Babies and kids</p><h3>Little White House gift shop</h3><p class="ad">At the Truman Little White House</p><p class="ds">Educational games, puzzles and toys.</p><div class="ft"><span class="w">Short walk</span><a class="m" href="https://www.google.com/maps/search/?api=1&amp;query=Truman+Little+White+House+Key+West">Map</a></div></div>
+
+<div class="store" data-c="art"><p class="k">Art</p><h3>Gingerbread Square Gallery</h3><p class="ad">1207 Duval Street</p><p class="ds">Key West's oldest art gallery: paintings, prints, glass and sculpture.</p><div class="ft"><span class="w">Longer walk</span><a class="m" href="https://www.google.com/maps/search/?api=1&amp;query=Gingerbread+Square+Gallery+1207+Duval+Street+Key+West">Map</a></div></div>
+<div class="store" data-c="art"><p class="k">Art</p><h3>Guild Hall Gallery</h3><p class="ad">On Duval Street</p><p class="ds">An artists' co-op in a historic Duval storefront.</p><div class="ft"><span class="w">Short walk</span><a class="m" href="https://www.google.com/maps/search/?api=1&amp;query=Guild+Hall+Gallery+Duval+Street+Key+West">Map</a></div></div>
+<div class="store" data-c="art"><p class="k">Art</p><h3>Art @830</h3><p class="ad">830 Caroline Street</p><p class="ds">Local artists, close to the Historic Seaport.</p><div class="ft"><span class="w">Short walk</span><a class="m" href="https://www.google.com/maps/search/?api=1&amp;query=Art+830+Caroline+Street+Key+West">Map</a></div></div>
+<div class="store" data-c="art"><p class="k">Art</p><h3>Wyland Galleries</h3><p class="ad">102 Duval Street</p><p class="ds">Big ocean and marine-life paintings, near the water end of Duval.</p><div class="ft"><span class="w">Short walk</span><a class="m" href="https://www.google.com/maps/search/?api=1&amp;query=Wyland+Galleries+102+Duval+Street+Key+West">Map</a></div></div>
+
+<div class="store" data-c="treat kw"><p class="k">Treats</p><h3>Kermit's Key Lime Shoppe</h3><p class="ad">By the Historic Seaport</p><p class="ds">Key lime pie, plus Key lime cookies, candy and sauces to take home.</p><div class="ft"><span class="w">Short walk</span><a class="m" href="https://www.google.com/maps/search/?api=1&amp;query=Kermit%27s+Key+West+Key+Lime+Shoppe">Map</a></div></div>
+<div class="store" data-c="treat"><p class="k">Treats</p><h3>Kilwins</h3><p class="ad">505 Duval Street</p><p class="ds">Chocolate, fudge made in the store and ice cream.</p><div class="ft"><span class="w">Steps away</span><a class="m" href="https://www.google.com/maps/search/?api=1&amp;query=Kilwins+505+Duval+Street+Key+West">Map</a></div></div>
+<div class="store" data-c="treat"><p class="k">Treats</p><h3>Key West Olive Oil &amp; Gourmet</h3><p class="ad">On Duval Street</p><p class="ds">Olive oils, vinegars and gourmet gifts, with free tastings.</p><div class="ft"><span class="w">Short walk</span><a class="m" href="https://www.google.com/maps/search/?api=1&amp;query=Key+West+Olive+Oil+Duval+Street">Map</a></div></div>
+</div>
+<p style="font-size:14px;color:var(--mut);margin-top:16px">Walk times are from La Concha. "Steps away" is under 5 minutes, "short walk" is 5 to 10, and "longer walk" is 10 to 20. Check hours before you go, especially on Sundays.</p>
+</div></section>
+
+<style>
+.foot{background:var(--sea);color:#fff}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;align-items:baseline}
+.foot b{font-family:"Abril Fatface",Georgia,serif;font-weight:400;font-size:22px}
+.foot p{margin:0}
+</style>
+<footer class="foot band"><div class="wrap">
+<b>See you in Key West</b>
+<p>Planned by Holly &amp; Jay. Questions? Text Jay at <span style="white-space:nowrap">(202) 790-9990</span>.</p>
+<p>La Concha Key West, 430 Duval Street, <span style="white-space:nowrap">(305) 296-2991</span></p>
+</div></footer>
+
+<script>
+{
+  // Paste La Concha's group booking link here once Aricia sends it (must start with https://)
+  const BOOK_URL = "";
+  const chips = [...document.querySelectorAll(".chip")];
+  const cards = [...document.querySelectorAll("#stores .store")];
+  const shopCount = document.getElementById("shopCount");
+  const filt = f => {
+    let n = 0;
+    cards.forEach(c => { const on = f === "all" || c.dataset.c.split(" ").includes(f); c.hidden = !on; if (on) n++; });
+    chips.forEach(b => b.setAttribute("aria-pressed", b.dataset.f === f ? "true" : "false"));
+    shopCount.textContent = "Showing " + n + (n === 1 ? " place" : " places");
+  };
+  chips.forEach(b => b.addEventListener("click", () => filt(b.dataset.f)));
+  filt("all");
+
+  // Paste the Spring Hill (Fairfield Inn) group booking link here when the hotel sends it (must start with https://)
+  const SPRING_URL = "";
+  if (/^https:\/\//.test(SPRING_URL)) {
+    const sb = document.getElementById("springBtn");
+    sb.href = SPRING_URL;
+    sb.textContent = "Book at the group rate";
+    sb.classList.remove("off");
+    sb.removeAttribute("aria-disabled");
+    sb.removeAttribute("role");
+    document.getElementById("springNote").textContent = "Use this link to get our group rate in Spring Hill.";
+  }
+
+  // Paste the Google Form RSVP link here when it's ready (must start with https://)
+  const FORM_URL = "";
+  if (/^https:\/\//.test(FORM_URL)) {
+    document.getElementById("formBtn").href = FORM_URL;
+    document.getElementById("formWrap").hidden = false;
+    document.getElementById("textWrap").hidden = true;
+    document.getElementById("rsvpIntro").textContent = "Fill out our short RSVP form so Jay knows who's coming to what. It helps with tee times, the van, the boat and the dinner count. Book your hotel room separately with the group link above.";
+  }
+
+  // Paste the St. Patrick's Day shirt and merch link here when it's ready (must start with https://)
+  const MERCH_URL = "";
+  const PHONE = "+12027909990";
+
+  const merchSoon = document.getElementById("merchSoon");
+  if (/^https:\/\//.test(MERCH_URL)) {
+    const a = document.createElement("a");
+    a.href = MERCH_URL;
+    a.textContent = "Order your St. Paddy's shirt";
+    a.style.fontWeight = "600";
+    a.style.color = "var(--grn)";
+    merchSoon.replaceChildren(a);
+  }
+
+  const bookBtn = document.getElementById("bookBtn");
+  const bookNote = document.getElementById("bookNote");
+  if (/^https:\/\//.test(BOOK_URL)) {
+    bookBtn.href = BOOK_URL;
+    bookBtn.textContent = "Book at the group rate";
+    bookBtn.classList.remove("off");
+    bookBtn.removeAttribute("aria-disabled");
+    bookBtn.removeAttribute("role");
+    bookNote.textContent = "Opens La Concha's booking page for our group. Book by February 15.";
+  }
+
+  const form = document.getElementById("rsvpForm");
+  const msg = document.getElementById("msg");
+  const sms = document.getElementById("smsBtn");
+  const copyBtn = document.getElementById("copyBtn");
+  const status = document.getElementById("status");
+  const KEY = "david80-rsvp";
+  const val = id => document.getElementById(id).value;
+
+  const build = () => {
+    const names = val("r-names").trim();
+    const picks = [...form.querySelectorAll("input[type=checkbox]:checked")].map(c => c.value);
+    const notes = val("r-notes").trim();
+    const lines = [
+      "RSVP for David's 80th",
+      "Names: " + (names || "(add names)"),
+      "La Concha room: " + val("r-room"),
+      "Count us in for: " + (picks.length ? picks.join(", ") : "(nothing checked yet)"),
+      "Spring Hill room: " + val("r-spring"),
+      "Extra nights: " + val("r-extra")
+    ];
+    if (notes) lines.push("Notes: " + notes);
+    return lines.join("\n");
+  };
+
+  const save = () => {
+    try {
+      localStorage.setItem(KEY, JSON.stringify({
+        names: val("r-names"), room: val("r-room"), spring: val("r-spring"), extra: val("r-extra"), notes: val("r-notes"),
+        picks: [...form.querySelectorAll("input[type=checkbox]")].map(c => c.checked)
+      }));
+    } catch (e) {}
+  };
+
+  const restore = () => {
+    try {
+      const d = JSON.parse(localStorage.getItem(KEY) || "null");
+      if (!d) return;
+      document.getElementById("r-names").value = d.names || "";
+      document.getElementById("r-room").value = d.room || "King bed";
+      document.getElementById("r-extra").value = d.extra || "No, just March 15–18";
+      document.getElementById("r-spring").value = d.spring || "No, I have a place to stay";
+      document.getElementById("r-notes").value = d.notes || "";
+      const boxes = form.querySelectorAll("input[type=checkbox]");
+      (d.picks || []).forEach((on, i) => { if (boxes[i]) boxes[i].checked = !!on; });
+    } catch (e) {}
+  };
+
+  const update = () => {
+    const text = build();
+    msg.textContent = text;
+    sms.href = "sms:" + PHONE + "?&body=" + encodeURIComponent(text);
+    status.textContent = "";
+    save();
+  };
+
+  form.addEventListener("input", update);
+  form.addEventListener("change", update);
+  form.addEventListener("submit", e => e.preventDefault());
+
+  copyBtn.addEventListener("click", () => {
+    const text = build();
+    try {
+      navigator.clipboard.writeText(text)
+        .then(() => { status.textContent = "Copied. Paste it into a text to Jay."; })
+        .catch(() => { status.textContent = "Copying isn't allowed here. Select the message above and copy it."; });
+    } catch (e) {
+      status.textContent = "Copying isn't allowed here. Select the message above and copy it.";
+    }
+  });
+
+  restore();
+  update();
+
+  const menuBtn = document.getElementById("menuBtn");
+  const menu = document.getElementById("menu");
+  const setMenu = open => { menu.classList.toggle("open", open); menuBtn.setAttribute("aria-expanded", open ? "true" : "false"); };
+  menuBtn.addEventListener("click", () => setMenu(!menu.classList.contains("open")));
+  menu.addEventListener("click", e => { if (e.target.closest("a")) setMenu(false); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape") setMenu(false); });
+  document.addEventListener("click", e => { if (!e.target.closest(".topbar")) setMenu(false); });
+}
+</script>
+</body>
+</html>
